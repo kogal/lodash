@@ -10453,7 +10453,7 @@
       function remainingWait(time) {
         var timeSinceLastCall = time - lastCallTime,
             timeSinceLastInvoke = time - lastInvokeTime,
-            timeWaiting = wait - timeSinceLastCall;
+            timeWaiting = wait - timeSinceLastInvoke;
 
         return maxing
           ? nativeMin(timeWaiting, maxWait - timeSinceLastInvoke)
